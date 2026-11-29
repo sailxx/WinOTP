@@ -64,7 +64,7 @@ jobs:
       - uses: actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be # v2
         with:
           subject-path: artifacts/WinOTP-Setup.exe
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         if: needs.scope.outputs.linux == 'true'
         with:
           name: linux-packages
