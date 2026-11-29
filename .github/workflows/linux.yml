@@ -49,7 +49,7 @@ jobs:
           xvfb-run -a artifacts/linux/packages/*.AppImage --appimage-extract-and-run --preview --screenshot "$PWD/artifacts/linux/packages/linux-appimage.png"
           test -s artifacts/linux/packages/linux-appimage.png
       - name: Store packages and Linux screenshots for approval
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux-packages
           path: artifacts/linux/packages/*
